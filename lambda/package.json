@@ -2,6 +2,6 @@
   "name": "ai-pathfinder-lambda",
   "version": "1.0.0",
   "dependencies": {
-    "@aws-sdk/client-bedrock-runtime": "^3.0.0"
+    "@aws-sdk/client-bedrock-runtime": "^3.987.0"
   }
 }
